@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Buket Mawar Merah",
+    "description": "Buket klasik yang sempurna untuk mengungkapkan cinta dan kasih sayang.",
+    "imageUrl": "image1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Rangkaian Bunga Lilin",
+    "description": "Perpaduan elegan antara bunga-bunga segar dengan lilin aromaterapi.",
+    "imageUrl": "image2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Standing bunga matahari",
+    "description": "Buket bunga matahari",
+    "imageUrl": "image3.jpg"
+  }
+]
